@@ -1,4 +1,4 @@
 ## Fundamentals
-1. [Data Structures and Algorithms in JavaScript - Full Course for Beginners](https://www.youtube.com/watch?v=t2CEgPsws3U){:target="_blank"}
+1. [Data Structures and Algorithms in JavaScript - Full Course for Beginners](https://www.youtube.com/watch?v=t2CEgPsws3U)
 
 ## Projects
