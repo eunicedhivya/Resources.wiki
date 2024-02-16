@@ -3,4 +3,4 @@
 2. [Learn Vite – Frontend Build Tool Course](https://www.youtube.com/watch?v=VAeRhmpcWEQ)
 
 ## Typescript
-[Learn TypeScript – Full Tutorial](https://www.youtube.com/watch?v=30LWjhZzg50&t=1s)
+1. [Learn TypeScript – Full Tutorial](https://www.youtube.com/watch?v=30LWjhZzg50&t=1s)
